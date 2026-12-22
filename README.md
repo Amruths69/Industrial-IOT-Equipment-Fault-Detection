@@ -1,0 +1,1 @@
+# Industrial-IOT-Equipment-Fault-Detection
